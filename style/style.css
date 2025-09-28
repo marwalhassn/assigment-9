@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    box-sizing: 50px;
+    
+}
+div{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    padding: 15px 10px;
+}
+
+.class0{
+    
+    display: flex;
+    justify-content:center;
+    align-content: center;
+    gap: 10px;
+}
+.class1{
+    display: flex;
+    gap:30px;
+    font-size: 16px;
+}
+.class1 a{
+    text-decoration: none;
+    color: black;
+    margin: 0 15px;
+}
+.class2{
+    display: flex;
+    gap: 10px;
+    font-size: 15px;
+}
+.text{
+    text-align: center;
+    font-size: 48px;
+}
+button{
+    background-color: antiquewhite;
+    display: flex;
+
+    align-content: center;
+    text-align: center;
+
+}
+
